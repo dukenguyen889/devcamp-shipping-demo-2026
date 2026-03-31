@@ -1,7 +1,7 @@
 function getMessage() {
   // processing
-  // update logic
-  return "Hello from prod";
+  // fix
+  return "Hello from production";
 }
 
 module.exports = { getMessage };
